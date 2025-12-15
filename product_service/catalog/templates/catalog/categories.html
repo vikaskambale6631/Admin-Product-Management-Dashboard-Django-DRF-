@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Catalog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            min-height: 100vh;
+        }
+
+        header {
+            background: #1f2937;
+            color: #fff;
+            padding: 20px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .category-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .category-card h2 {
+            font-size: 1.4rem;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .category-card p {
+            font-size: 0.95rem;
+            color: #6b7280;
+            margin-bottom: 16px;
+        }
+
+        .product-list {
+            list-style: none;
+        }
+
+        .product-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 12px;
+            background: #f9fafb;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+
+        .badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .veg {
+            background: #16a34a;
+        }
+
+        .non-veg {
+            background: #dc2626;
+        }
+
+        .empty {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9ca3af;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85rem;
+            color: #6b7280;
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Product Categories</h1>
+</header>
+
+<div class="container">
+    <div class="grid">
+
+        {% for category in categories %}
+        <div class="category-card">
+            <h2>{{ category.name }}</h2>
+            <p>{{ category.description }}</p>
+
+            <ul class="product-list">
+                {% for product in category.products.all %}
+                <li>
+                    {{ product.name }}
+                    <span class="badge {{ product.tag }}">
+                        {{ product.tag }}
+                    </span>
+                </li>
+                {% empty %}
+                <div class="empty">No products available</div>
+                {% endfor %}
+            </ul>
+        </div>
+        {% empty %}
+        <p class="empty">No categories found.</p>
+        {% endfor %}
+
+    </div>
+</div>
+
+<footer>
+    © 2025 Product Catalog • Built with Django
+</footer>
+
+</body>
+</html>

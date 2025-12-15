@@ -1,0 +1,602 @@
+[
+    {
+        "label": "django.core.validators",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.core.validators",
+        "description": "django.core.validators",
+        "detail": "django.core.validators",
+        "documentation": {}
+    },
+    {
+        "label": "URLValidator",
+        "importPath": "django.core.validators",
+        "description": "django.core.validators",
+        "isExtraImport": true,
+        "detail": "django.core.validators",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "generics",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "method_decorator",
+        "importPath": "django.utils.decorators",
+        "description": "django.utils.decorators",
+        "isExtraImport": true,
+        "detail": "django.utils.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_exempt",
+        "importPath": "django.views.decorators.csrf",
+        "description": "django.views.decorators.csrf",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "api_directory",
+        "importPath": "catalog.views",
+        "description": "catalog.views",
+        "isExtraImport": true,
+        "detail": "catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "product_service.catalog.migrations.0001_initial",
+        "description": "product_service.catalog.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='ProductCategory',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),\n                ('name', models.CharField(max_length=100, unique=True)),",
+        "detail": "product_service.catalog.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "ProductCategoryAdmin",
+        "kind": 6,
+        "importPath": "product_service.catalog.admin",
+        "description": "product_service.catalog.admin",
+        "peekOfCode": "class ProductCategoryAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'is_active', 'created_at')\n    search_fields = ('name',)\n    list_filter = ('is_active',)\n@admin.register(Product)\nclass ProductAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'tag', 'category', 'is_active', 'created_at')\n    search_fields = ('name',)\n    list_filter = ('tag', 'is_active', 'category')",
+        "detail": "product_service.catalog.admin",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAdmin",
+        "kind": 6,
+        "importPath": "product_service.catalog.admin",
+        "description": "product_service.catalog.admin",
+        "peekOfCode": "class ProductAdmin(admin.ModelAdmin):\n    list_display = ('id', 'name', 'tag', 'category', 'is_active', 'created_at')\n    search_fields = ('name',)\n    list_filter = ('tag', 'is_active', 'category')",
+        "detail": "product_service.catalog.admin",
+        "documentation": {}
+    },
+    {
+        "label": "CatalogConfig",
+        "kind": 6,
+        "importPath": "product_service.catalog.apps",
+        "description": "product_service.catalog.apps",
+        "peekOfCode": "class CatalogConfig(AppConfig):\n    name = 'catalog'",
+        "detail": "product_service.catalog.apps",
+        "documentation": {}
+    },
+    {
+        "label": "ProductCategory",
+        "kind": 6,
+        "importPath": "product_service.catalog.models",
+        "description": "product_service.catalog.models",
+        "peekOfCode": "class ProductCategory(models.Model):\n    name = models.CharField(max_length=100, unique=True)\n    description = models.TextField()\n    is_active = models.BooleanField(default=True)\n    image_url = models.URLField(validators=[URLValidator()])\n    created_at = models.DateTimeField(auto_now_add=True)\n    def __str__(self):\n        return self.name\nclass Product(models.Model):\n    TAG_CHOICES = [",
+        "detail": "product_service.catalog.models",
+        "documentation": {}
+    },
+    {
+        "label": "Product",
+        "kind": 6,
+        "importPath": "product_service.catalog.models",
+        "description": "product_service.catalog.models",
+        "peekOfCode": "class Product(models.Model):\n    TAG_CHOICES = [\n        ('veg', 'Veg'),\n        ('non-veg', 'Non-Veg'),\n    ]\n    category = models.ForeignKey(\n        ProductCategory,\n        on_delete=models.CASCADE,\n        related_name='products'\n    )",
+        "detail": "product_service.catalog.models",
+        "documentation": {}
+    },
+    {
+        "label": "ProductSerializer",
+        "kind": 6,
+        "importPath": "product_service.catalog.serializers",
+        "description": "product_service.catalog.serializers",
+        "peekOfCode": "class ProductSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Product\n        fields = '__all__'\nclass ProductCategorySerializer(serializers.ModelSerializer):\n    products = ProductSerializer(many=True, read_only=True)\n    class Meta:\n        model = ProductCategory\n        fields = '__all__'",
+        "detail": "product_service.catalog.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "ProductCategorySerializer",
+        "kind": 6,
+        "importPath": "product_service.catalog.serializers",
+        "description": "product_service.catalog.serializers",
+        "peekOfCode": "class ProductCategorySerializer(serializers.ModelSerializer):\n    products = ProductSerializer(many=True, read_only=True)\n    class Meta:\n        model = ProductCategory\n        fields = '__all__'",
+        "detail": "product_service.catalog.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "product_service.catalog.urls",
+        "description": "product_service.catalog.urls",
+        "peekOfCode": "urlpatterns = [\n    path('products/create/', ProductCreateView.as_view()),\n    path('products/', ProductListView.as_view()),\n    path('products/update/<int:pk>/', ProductUpdateView.as_view()),\n    path('products/delete/<int:pk>/', ProductDeleteView.as_view()),\n    path('products/search/', ProductSearchView.as_view()),\n    path('products/category/<int:category_id>/', ProductFilterByCategoryView.as_view()),\n    path('categories/products/', CategoryWithProductsView.as_view()),\n    path('categories/', CategoryListView.as_view()),\n    path('categories-page/', category_page, name='categories-page'),",
+        "detail": "product_service.catalog.urls",
+        "documentation": {}
+    },
+    {
+        "label": "ProductCreateView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductCreateView(generics.CreateAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductListView(generics.ListAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductUpdateView(generics.UpdateAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductDeleteView(generics.DestroyAPIView):",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "ProductListView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductListView(generics.ListAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductUpdateView(generics.UpdateAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductDeleteView(generics.DestroyAPIView):\n    queryset = Product.objects.all()\nclass ProductSearchView(generics.ListAPIView):\n    serializer_class = ProductSerializer",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "ProductUpdateView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductUpdateView(generics.UpdateAPIView):\n    queryset = Product.objects.all()\n    serializer_class = ProductSerializer\nclass ProductDeleteView(generics.DestroyAPIView):\n    queryset = Product.objects.all()\nclass ProductSearchView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):\n        name = self.request.query_params.get('name')\n        return Product.objects.filter(name__icontains=name)",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "ProductDeleteView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductDeleteView(generics.DestroyAPIView):\n    queryset = Product.objects.all()\nclass ProductSearchView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):\n        name = self.request.query_params.get('name')\n        return Product.objects.filter(name__icontains=name)\nclass ProductFilterByCategoryView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "ProductSearchView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductSearchView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):\n        name = self.request.query_params.get('name')\n        return Product.objects.filter(name__icontains=name)\nclass ProductFilterByCategoryView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):\n        category_id = self.kwargs['category_id']\n        return Product.objects.filter(category_id=category_id)",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "ProductFilterByCategoryView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class ProductFilterByCategoryView(generics.ListAPIView):\n    serializer_class = ProductSerializer\n    def get_queryset(self):\n        category_id = self.kwargs['category_id']\n        return Product.objects.filter(category_id=category_id)\nclass CategoryWithProductsView(generics.ListAPIView):\n    queryset = ProductCategory.objects.prefetch_related('products')\n    serializer_class = ProductCategorySerializer\nclass CategoryListView(generics.ListCreateAPIView):\n    queryset = ProductCategory.objects.all()",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryWithProductsView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class CategoryWithProductsView(generics.ListAPIView):\n    queryset = ProductCategory.objects.prefetch_related('products')\n    serializer_class = ProductCategorySerializer\nclass CategoryListView(generics.ListCreateAPIView):\n    queryset = ProductCategory.objects.all()\n    serializer_class = ProductCategorySerializer\ndef category_page(request):\n    categories = ProductCategory.objects.prefetch_related('products')\n    return render(request, 'catalog/categories.html', {'categories': categories})\ndef api_frontend_page(request):",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryListView",
+        "kind": 6,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "class CategoryListView(generics.ListCreateAPIView):\n    queryset = ProductCategory.objects.all()\n    serializer_class = ProductCategorySerializer\ndef category_page(request):\n    categories = ProductCategory.objects.prefetch_related('products')\n    return render(request, 'catalog/categories.html', {'categories': categories})\ndef api_frontend_page(request):\n    return render(request, 'catalog/api_frontend.html')\ndef product_create_page(request):\n    return render(request, 'catalog/product_create.html')",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "category_page",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def category_page(request):\n    categories = ProductCategory.objects.prefetch_related('products')\n    return render(request, 'catalog/categories.html', {'categories': categories})\ndef api_frontend_page(request):\n    return render(request, 'catalog/api_frontend.html')\ndef product_create_page(request):\n    return render(request, 'catalog/product_create.html')\ndef admin_panel(request):\n    return render(request, 'catalog/admin_panel.html')\ndef api_tester(request):",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "api_frontend_page",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def api_frontend_page(request):\n    return render(request, 'catalog/api_frontend.html')\ndef product_create_page(request):\n    return render(request, 'catalog/product_create.html')\ndef admin_panel(request):\n    return render(request, 'catalog/admin_panel.html')\ndef api_tester(request):\n    return render(request, 'catalog/api_tester.html')\ndef api_directory(request):\n    base_url = request.build_absolute_uri(\"/\")[:-1]",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "product_create_page",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def product_create_page(request):\n    return render(request, 'catalog/product_create.html')\ndef admin_panel(request):\n    return render(request, 'catalog/admin_panel.html')\ndef api_tester(request):\n    return render(request, 'catalog/api_tester.html')\ndef api_directory(request):\n    base_url = request.build_absolute_uri(\"/\")[:-1]\n    # example: http://127.0.0.1:8000\n    apis = [",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "admin_panel",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def admin_panel(request):\n    return render(request, 'catalog/admin_panel.html')\ndef api_tester(request):\n    return render(request, 'catalog/api_tester.html')\ndef api_directory(request):\n    base_url = request.build_absolute_uri(\"/\")[:-1]\n    # example: http://127.0.0.1:8000\n    apis = [\n        {\n            \"module\": \"Products\",",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "api_tester",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def api_tester(request):\n    return render(request, 'catalog/api_tester.html')\ndef api_directory(request):\n    base_url = request.build_absolute_uri(\"/\")[:-1]\n    # example: http://127.0.0.1:8000\n    apis = [\n        {\n            \"module\": \"Products\",\n            \"url\": f\"{base_url}/api/products/\",\n            \"method\": \"GET\",",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "api_directory",
+        "kind": 2,
+        "importPath": "product_service.catalog.views",
+        "description": "product_service.catalog.views",
+        "peekOfCode": "def api_directory(request):\n    base_url = request.build_absolute_uri(\"/\")[:-1]\n    # example: http://127.0.0.1:8000\n    apis = [\n        {\n            \"module\": \"Products\",\n            \"url\": f\"{base_url}/api/products/\",\n            \"method\": \"GET\",\n            \"desc\": \"Get all products\"\n        },",
+        "detail": "product_service.catalog.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "product_service.product_service.asgi",
+        "description": "product_service.product_service.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "product_service.product_service.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-vg&+$ox4v-a4442r1=g=i+_o33tq=_@05%d_g%x29-(v*s1u$j'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-vg&+$ox4v-a4442r1=g=i+_o33tq=_@05%d_g%x29-(v*s1u$j'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'rest_framework',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'rest_framework',\n    'catalog',\n]",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'product_service.urls'",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "ROOT_URLCONF = 'product_service.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',\n                'django.contrib.messages.context_processors.messages',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'product_service.wsgi.application'\n# Database\n# https://docs.djangoproject.com/en/6.0/ref/settings/#databases\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation\n# https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators\nAUTH_PASSWORD_VALIDATORS = [\n    {",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',\n    ]",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',\n    ]\n}",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',\n    ]\n}",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "STATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',\n    ]\n}",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "product_service.product_service.settings",
+        "description": "product_service.product_service.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework.authentication.BasicAuthentication',\n    ]\n}",
+        "detail": "product_service.product_service.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "product_service.product_service.urls",
+        "description": "product_service.product_service.urls",
+        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    path('api/', include('catalog.urls')),\n]",
+        "detail": "product_service.product_service.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "product_service.product_service.wsgi",
+        "description": "product_service.product_service.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "product_service.product_service.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "product_service.manage",
+        "description": "product_service.manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'product_service.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "product_service.manage",
+        "documentation": {}
+    }
+]

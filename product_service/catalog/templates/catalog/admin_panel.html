@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+/* ================= ROOT ================= */
+:root{
+  --glass:rgba(255,255,255,0.12);
+  --border:rgba(255,255,255,0.25);
+  --text:#fff;
+}
+
+/* ================= GLOBAL ================= */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Poppins,sans-serif;
+  color:var(--text);
+  background:linear-gradient(270deg,#2563eb,#9333ea,#ec4899,#22c55e);
+  background-size:600% 600%;
+  animation:bgMove 12s infinite;
+}
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* ================= LAYOUT ================= */
+.layout{
+  display:flex;
+  min-height:100vh;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+  width:260px;
+  background:rgba(0,0,0,0.45);
+  backdrop-filter:blur(15px);
+  padding:20px;
+}
+.sidebar h2{
+  text-align:center;
+  margin-bottom:30px;
+  letter-spacing:1px;
+}
+.sidebar button{
+  width:100%;
+  margin-bottom:12px;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#2563eb,#9333ea);
+  color:#fff;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+.sidebar button:hover{
+  transform:translateX(6px);
+}
+
+/* ================= MAIN ================= */
+.main{
+  flex:1;
+  padding:25px;
+  animation:fade 0.6s ease;
+}
+@keyframes fade{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1}
+}
+
+/* ================= TITLE ================= */
+h1{
+  text-align:center;
+  font-size:44px;
+  font-weight:700;
+  margin-bottom:30px;
+  background:linear-gradient(135deg,#fff,#e0e7ff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* ================= CARD ================= */
+.card{
+  background:var(--glass);
+  backdrop-filter:blur(18px);
+  border:1px solid var(--border);
+  padding:20px;
+  border-radius:18px;
+  margin-bottom:22px;
+  box-shadow:0 25px 50px rgba(0,0,0,0.35);
+}
+
+/* ================= METRICS ================= */
+.metrics{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:18px;
+}
+.metric{
+  text-align:center;
+  font-weight:600;
+}
+.metric span{
+  display:block;
+  font-size:26px;
+  margin-top:6px;
+}
+
+/* ================= FORM ================= */
+input,select{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  margin-bottom:12px;
+  outline:none;
+}
+
+/* ================= BUTTON ================= */
+.action-btn{
+  padding:12px 18px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#2563eb,#9333ea,#ec4899);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* ================= TABLE ================= */
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+th,td{
+  padding:12px;
+  text-align:center;
+}
+th{
+  background:rgba(0,0,0,0.45);
+}
+tr:hover{
+  background:rgba(255,255,255,0.08);
+}
+
+/* ================= CHART GRID ================= */
+.charts{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <h2>ADMIN</h2>
+    <button onclick="goTo('/api/categories-page/')">📦 Categories</button>
+    <button onclick="goTo('/api/api-tester/')">🧪 API Tester</button>
+    <button onclick="goTo('/api/directory/')">📂 API Directory</button>
+    <button onclick="toggleTheme()">🌙 / ☀ Theme</button>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main">
+
+    <h1>ADMIN DASHBOARD</h1>
+
+    <!-- Metrics -->
+    <div class="metrics card">
+      <div class="metric">Total Products<span id="totalProducts">0</span></div>
+      <div class="metric">Veg<span id="vegCount">0</span></div>
+      <div class="metric">Non-Veg<span id="nonVegCount">0</span></div>
+      <div class="metric">Categories<span id="categoryCount">0</span></div>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+      <div class="card">
+        <h3>Products Distribution</h3>
+        <canvas id="productChart"></canvas>
+      </div>
+      <div class="card">
+        <h3>Monthly Sales (Demo)</h3>
+        <canvas id="salesChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="card">
+      <input id="searchInput" placeholder="Search product..." oninput="renderProducts()">
+      <select id="filterTag" onchange="renderProducts()">
+        <option value="">All</option>
+        <option value="veg">Veg</option>
+        <option value="non-veg">Non-Veg</option>
+      </select>
+    </div>
+
+    <!-- Form -->
+    <div class="card">
+      <h3 id="formTitle">Create Product</h3>
+      <input type="hidden" id="productId">
+      <input id="name" placeholder="Product Name">
+      <select id="tag">
+        <option value="">Tag</option>
+        <option value="veg">Veg</option>
+        <option value="non-veg">Non-Veg</option>
+      </select>
+      <select id="category"></select>
+      <button class="action-btn" onclick="saveProduct()">Save</button>
+    </div>
+
+    <!-- Table -->
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>Tag</th><th>Category</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="table"></tbody>
+      </table>
+    </div>
+
+  </main>
+</div>
+
+<script>
+/* ===== SAME BACKEND LOGIC ===== */
+const PRODUCT_API="/api/products/";
+const CREATE_API="/api/products/create/";
+const CATEGORY_API="/api/categories/";
+const ADMIN_PASSWORD="admin123";
+let products=[];
+
+/* ===== AUTH ===== */
+if(!localStorage.getItem("auth")){
+  const pass=prompt("Enter Admin Password");
+  if(pass===ADMIN_PASSWORD){
+    localStorage.setItem("auth","1");
+  }else{
+    alert("Wrong password");
+    location.reload();
+  }
+}
+
+/* ===== NAV ===== */
+function goTo(url){ window.location.href=url }
+
+/* ===== LOAD DATA ===== */
+function loadCategories(){
+  fetch(CATEGORY_API).then(r=>r.json()).then(d=>{
+    category.innerHTML="";
+    categoryCount.innerText=d.length;
+    d.forEach(c=>{
+      category.innerHTML+=`<option value="${c.id}">${c.name}</option>`;
+    });
+  });
+}
+
+function loadProducts(){
+  fetch(PRODUCT_API).then(r=>r.json()).then(d=>{
+    products=d;
+    totalProducts.innerText=d.length;
+    vegCount.innerText=d.filter(p=>p.tag==="veg").length;
+    nonVegCount.innerText=d.filter(p=>p.tag==="non-veg").length;
+    renderProducts();
+    renderCharts();
+  });
+}
+
+/* ===== RENDER ===== */
+function renderProducts(){
+  const s=searchInput.value.toLowerCase();
+  const f=filterTag.value;
+  table.innerHTML="";
+  products.filter(p=>(!s||p.name.toLowerCase().includes(s))&&(!f||p.tag===f))
+  .forEach(p=>{
+    table.innerHTML+=`
+    <tr>
+      <td>${p.id}</td>
+      <td>${p.name}</td>
+      <td>${p.tag}</td>
+      <td>${p.category}</td>
+      <td>
+        <button onclick="editProduct(${p.id})">Edit</button>
+        <button onclick="deleteProduct(${p.id})">Delete</button>
+      </td>
+    </tr>`;
+  });
+}
+
+/* ===== CRUD ===== */
+function saveProduct(){
+  const id=productId.value;
+  const payload={name:name.value,tag:tag.value,category:category.value,is_active:true};
+  fetch(id?`/api/products/update/${id}/`:CREATE_API,{
+    method:id?"PUT":"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(payload)
+  }).then(()=>{
+    productId.value="";
+    name.value="";
+    tag.value="";
+    formTitle.innerText="Create Product";
+    loadProducts();
+  });
+}
+function editProduct(id){
+  const p=products.find(x=>x.id===id);
+  productId.value=p.id;
+  name.value=p.name;
+  tag.value=p.tag;
+  category.value=p.category;
+  formTitle.innerText="Update Product";
+}
+function deleteProduct(id){
+  if(confirm("Delete product?")){
+    fetch(`/api/products/delete/${id}/`,{method:"DELETE"}).then(loadProducts);
+  }
+}
+
+/* ===== CHARTS ===== */
+let productChart,salesChart;
+function renderCharts(){
+  if(productChart) productChart.destroy();
+  if(salesChart) salesChart.destroy();
+
+  productChart=new Chart(productChartEl,{
+    type:"doughnut",
+    data:{
+      labels:["Veg","Non-Veg"],
+      datasets:[{
+        data:[vegCount.innerText,nonVegCount.innerText],
+        backgroundColor:["#22c55e","#ef4444"]
+      }]
+    }
+  });
+
+  salesChart=new Chart(salesChartEl,{
+    type:"line",
+    data:{
+      labels:["Jan","Feb","Mar","Apr","May","Jun"],
+      datasets:[{
+        label:"Sales",
+        data:[12,19,8,15,22,18],
+        borderWidth:3
+      }]
+    }
+  });
+}
+
+const productChartEl=document.getElementById("productChart");
+const salesChartEl=document.getElementById("salesChart");
+
+/* ===== INIT ===== */
+loadCategories();
+loadProducts();
+</script>
+
+</body>
+</html>

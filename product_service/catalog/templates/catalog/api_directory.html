@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>API Directory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  padding:20px;
+  font-family:Poppins,sans-serif;
+  background:#f1f5f9;
+}
+h1{text-align:center;margin-bottom:20px}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+}
+th,td{
+  padding:12px;
+  border-bottom:1px solid #e5e7eb;
+}
+th{
+  background:#2563eb;
+  color:#fff;
+  text-align:left;
+}
+.badge{
+  padding:4px 8px;
+  border-radius:6px;
+  color:#fff;
+  font-size:12px;
+}
+.GET{background:#16a34a}
+.POST{background:#2563eb}
+.PUT{background:#f59e0b}
+.DELETE{background:#dc2626}
+</style>
+</head>
+
+<body>
+
+<h1>📌 API Directory</h1>
+
+<table>
+<thead>
+<tr>
+  <th>Module</th>
+  <th>API URL</th>
+  <th>Method</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+
+{% for api in apis %}
+<tr>
+  <td>{{ api.module }}</td>
+  <td>{{ api.url }}</td>
+  <td><span class="badge {{ api.method }}">{{ api.method }}</span></td>
+  <td>{{ api.desc }}</td>
+</tr>
+{% endfor %}
+
+</tbody>
+</table>
+
+</body>
+</html>
